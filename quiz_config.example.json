@@ -1,0 +1,35 @@
+{
+  "_comment": "=== Auto Quiz Solver 配置文件 ===",
+  "_comment_api": "API 配置 - 支持任意 OpenAI 兼容接口",
+  "api_key": "your-api-key-here",
+  "api_base": "https://ark.cn-beijing.volces.com/api/v3",
+  "model": "doubao-seed-2-0-pro-260215",
+  "temperature": 0.0,
+  "max_tokens": 1024,
+
+  "_comment_browser": "浏览器路径 - 留空自动检测 Chrome/Edge",
+  "browser_path": "",
+
+  "_comment_quiz": "答题参数",
+  "last_url": "",
+  "max_questions": 50,
+  "question_delay": 1.5,
+
+  "_comment_selectors": "CSS 选择器 (可选, 用于精确定位页面元素)",
+  "option_selector": "",
+  "next_selector": "",
+
+  "_comment_region": "手动截图区域 (quiz_helper.py 使用)",
+  "region": null,
+
+  "_comment_providers": "=== 常用 API 地址参考 ===",
+  "_comment_provider_ark": "火山引擎 Ark (豆包): https://ark.cn-beijing.volces.com/api/v3",
+  "_comment_provider_openai": "OpenAI: https://api.openai.com/v1",
+  "_comment_provider_azure": "Azure OpenAI: https://YOUR_RESOURCE.openai.azure.com",
+  "_comment_provider_local": "本地模型 (Ollama/LM Studio): http://localhost:11434/v1",
+
+  "_comment_models": "=== 常用模型名参考 ===",
+  "_comment_model_doubao": "豆包: doubao-seed-2-0-pro-260215, doubao-vision-pro-32k",
+  "_comment_model_openai": "OpenAI: gpt-4o, gpt-4o-mini",
+  "_comment_model_claude": "Claude (需代理): claude-sonnet-4-6"
+}
